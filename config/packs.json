@@ -1,0 +1,40 @@
+{
+  "minepreggo_bp": {
+    "output_name": "MinePreggo_BP",
+    "folder_name": "MinePreggo_BP",
+    "display_name": {
+      "en_US": "Minepreggo [Bedrock] BP",
+      "zh_CN": "Minepreggo [基岩版] 行为包"
+    },
+    "description": {
+      "en_US": "Pregnancy, family life and the creatures that come with it.",
+      "zh_CN": "怀孕、家庭生活，以及随之而来的生物。"
+    },
+    "base_dir": "behavior_pack",
+    "uuid": "8f2a6c1d-4b3e-4f7a-9c21-6d5e8b0a1f23",
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "minepreggo_rp": {
+    "output_name": "MinePreggo_RP",
+    "folder_name": "MinePreggo_RP",
+    "display_name": {
+      "en_US": "Minepreggo [Bedrock] RP",
+      "zh_CN": "Minepreggo [基岩版] 资源包"
+    },
+    "description": {
+      "en_US": "Assets for the Minepreggo Bedrock port.",
+      "zh_CN": "Minepreggo 基岩版移植资源。"
+    },
+    "base_dir": "resource_pack",
+    "uuid": "bc5d9f4a-7e6b-4cad-8f54-9a8b1e3d4c56",
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minepreggo:zombie_girl",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/minepreggo_custom/zombie_girl"
+      },
+      "geometry": {
+        "default": "geometry.minepreggo.zombie_girl"
+      },
+      "animations": {
+        "idle": "animation.minepreggo.zombie_girl.idle",
+        "walk": "animation.minepreggo.zombie_girl.walk",
+        "sex_p1": "animation.minepreggo.zombie_girl.sex_p1",
+        "sex_peak": "animation.minepreggo.zombie_girl.sex_peak",
+        "idle_walk": "controller.animation.minepreggo.zombie_girl.general"
+      },
+      "scripts": {
+        "animate": [
+          "idle_walk"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.minepreggo.zombie_girl"
+      ]
+    }
+  }
+}

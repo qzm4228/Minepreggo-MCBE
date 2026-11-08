@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "minepreggo",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "minepreggo_interaction_wand": {
+      "textures": "textures/items/minepreggo/specimen_tube"
+    },
+    "minepreggo_zombie_girl_spawn_egg": {
+      "textures": "textures/items/minepreggo/tamable_zombie_girl_spawn_egg"
+    }
+  }
+}

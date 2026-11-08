@@ -1,0 +1,194 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "minepreggo.belly_touch": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/belly_touch",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.pregnant_preggo_mob_death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/pregnant_preggo_mob_death",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.pregnancy_pain1": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/pregnancy_pain1",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.pregnancy_pain2": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/pregnancy_pain2",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.pregnancy_pain3": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/pregnancy_pain3",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.pregnancy_pain4": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/pregnancy_pain4",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_birth_1": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_birth_1",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_birth_2": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_birth_2",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_contraction": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_contraction",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_miscarriage": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_miscarriage",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_1": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_1",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_2": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_2",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_3": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_3",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_4": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_4",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_5": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_5",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.stomach_growls_6": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/stomach_growls_6",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_push_1": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_push_1",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_push_2": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_push_2",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.player_push_3": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/player_push_3",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.splash": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/splash",
+          "stream": false
+        }
+      ]
+    },
+    "minepreggo.spunk": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/minepreggo/spunk",
+          "stream": false
+        }
+      ]
+    }
+  }
+}

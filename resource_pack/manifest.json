@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "bc5d9f4a-7e6b-4cad-8f54-9a8b1e3d4c56",
+    "version": [
+      26,
+      1108,
+      13
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "cd6ea05b-8f7c-4dbe-9a65-0b9c2f4e5d67",
+      "version": [
+        26,
+        1108,
+        13
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "砂墨SandMo",
+      "Bilibili: 砂墨",
+      "原创: DixMK"
+    ],
+    "license": "All Rights Reserved"
+  }
+}

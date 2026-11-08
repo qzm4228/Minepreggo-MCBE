@@ -1,0 +1,4181 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.minepreggo.player.gender_male_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "male_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "male_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.gender_female_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "male_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "male_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "female_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.gender_male_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "male_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "male_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "female_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.gender_female_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "male_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "male_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.off": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p0_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p1_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p2_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p3_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p4_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p5_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p6_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p7_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p8_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p9_default": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p0_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p1_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p2_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p3_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p4_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p5_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p6_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p7_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p8_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.belly.p9_predefined": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "female_body_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "female_body_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_default_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p0_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p1_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p2_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p3_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p4_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p5_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p6_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p7_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p8_predefined_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "belly_p9_predefined_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.off": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.size1": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.size2": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.size3": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            1.15,
+            1.15,
+            1.15
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.size4": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            1.3,
+            1.3,
+            1.3
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.player.chest.size5": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "boobs": {
+          "scale": [
+            1.45,
+            1.45,
+            1.45
+          ]
+        }
+      }
+    }
+  }
+}

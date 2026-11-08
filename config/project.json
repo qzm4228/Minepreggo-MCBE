@@ -1,0 +1,18 @@
+{
+  "id": "minepreggo",
+  "namespace": "minepreggo",
+  "bundle_prefix": "MinePreggo",
+  "authors": [
+    "砂墨SandMo",
+    "Bilibili: 砂墨",
+    "原创: DixMK"
+  ],
+  "license": "All Rights Reserved",
+  "platforms": [
+    "PC",
+    "Mobile"
+  ],
+  "platform_overrides": {},
+  "source_jar": "jar/minepreggo-official-1.3.6-mc1.20.1.jar",
+  "source_dir": ".work/mod"
+}

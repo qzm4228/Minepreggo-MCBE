@@ -1,0 +1,52 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.minepreggo.zombie_girl.general": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "sex": "q.property('minepreggo:sex')"
+            },
+            {
+              "walk": "q.modified_move_speed > 0.1"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "walk": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
+              "sex": "q.property('minepreggo:sex')"
+            },
+            {
+              "idle": "q.modified_move_speed <= 0.1"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "sex": {
+          "animations": [
+            "sex_p1"
+          ],
+          "transitions": [
+            {
+              "idle": "!q.property('minepreggo:sex') && q.modified_move_speed <= 0.1"
+            },
+            {
+              "walk": "!q.property('minepreggo:sex') && q.modified_move_speed > 0.1"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    }
+  }
+}
