@@ -8,14 +8,14 @@
 **1.21.100 用这个：**
 
 ```
-dist/MinePreggo_26.1108.13_1.21.100.mcaddon
+dist/MinePreggo_26.1108.22_1.21.100.mcaddon
 ```
 
 其他版本：
 
 ```
-dist/MinePreggo_26.1108.13_1.21.80-1.26.20.mcaddon   # 1.21.80–1.26.20
-dist/MinePreggo_26.1108.13_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
+dist/MinePreggo_26.1108.22_1.21.80-1.26.20.mcaddon   # 1.21.80–1.26.20
+dist/MinePreggo_26.1108.22_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
 ```
 
 手机端可以用同名的 `_Mobile` 包，内容与 PC 版一致。
@@ -25,7 +25,7 @@ dist/MinePreggo_26.1108.13_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
 
 ## 2. 第一次进入
 
-1. 进入世界后约 2 秒会弹出性别选择：`女性` / `男性`。表单被其他 UI 占用时服务器会自动重试；`/reload` 后也会检查在线但未选性别的玩家。
+1. 进入游戏会自动弹出性别选择（`女性` / `男性`）。未选择前每 2 秒补弹一次，客户端仍在加载或表单被其他 UI 占用时会自动重试；`/reload` 后也会给在线但未选性别的玩家补弹。加载界面阶段被客户端丢弃的弹窗不会误判为“已选择”，只有真正的关闭操作才按原始逻辑默认男性。
 2. 选女性才能怀孕；男性也能互动，但不会受孕。
 3. 选完性别后会弹出皮肤类型：默认（玩家皮肤） / 预设（女性 Alex / 男性 Steve）；也可随时运行 /scriptevent minepreggo:skin。
 4. 选完后会获得：
@@ -92,19 +92,29 @@ dist/MinePreggo_26.1108.13_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
 - 选女性：
   - 默认皮肤：`geometry.minepreggo.female_default`（slim）+ `female_body_default`（`bP.a`/`bN`），使用玩家自己的皮肤。
   - 预设皮肤：`geometry.minepreggo.female_predefined`（slim）+ `female_body_predefined`（`bP.b`/`bQ`），使用 Alex extra 贴图。
+  - 预设裸体：`female_predefined_naked` + `female_body_predefined_naked`，使用 Alex naked / `alex_extra_naked`。
 - 选男性：
   - 默认皮肤：`geometry.minepreggo.male_default`（classic），使用玩家自己的皮肤，无女性身体层。
   - 预设皮肤：`geometry.minepreggo.male_predefined`（classic），使用 Steve，无女性身体层。
-- 胸围尺寸：
+  - 预设裸体：`male_predefined_naked`，使用 Steve naked。
+- 胸部 scale：
 
 ```
-/scriptevent minepreggo:chest 3
+/scriptevent minepreggo:chest 1.0
 ```
 
-  范围 0–5，默认 3；0 隐藏胸部。
-- 怀孕 P0–P9 显示对应的 `belly_pN_default` / `belly_pN_predefined`（`bO` / `bR` 完整阶段身体：腿/胸/肚子/臀部），未怀孕时全部隐藏并显示 `female_body_*`。
-- 默认模式的身体层与阶段层使用玩家皮肤（`Texture.default`）；预设模式使用 `alex_extra` / `alex_pN_extra`。
+  范围 0.8–1.3，默认 1.0；对应原版 `kF` 滑条。
+- 预定义皮肤穿衣/裸体：
+
+```
+/scriptevent minepreggo:clothing dressed
+/scriptevent minepreggo:clothing naked
+```
+
+- 怀孕 P0–P9 显示对应的 `belly_pN_default` / `belly_pN_predefined` / `belly_pN_predefined_naked`（`bO` / `bR` 完整阶段身体：腿/胸/肚子/臀部），未怀孕时全部隐藏并显示 `female_body_*`。
+- 默认模式的身体层与阶段层使用玩家皮肤（`Texture.default`）；预定义模式使用 `alex_extra` / `alex_pN_extra`，裸体模式使用 `alex_extra_naked` / `alex_pN_extra_naked`。
 - 基础模型固定为女性 slim、男性 classic；这是 Bedrock 服务端无法读取玩家皮肤模型类型的限制。
+- 分层模型可能和护甲、披风、第一人称手臂穿插；后续单独处理。
 - 分层模型可能和护甲、披风、第一人称手臂穿插；后续单独处理。
 
 ## 6. 调试命令
@@ -119,12 +129,18 @@ dist/MinePreggo_26.1108.13_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
 | `/scriptevent minepreggo:give` | 发互动道具 + 生成蛋 |
 | `/scriptevent minepreggo:sex` | 与最近僵尸娘开始互动 |
 | `/scriptevent minepreggo:pregnant` | 直接受孕（测试） |
-| `/scriptevent minepreggo:chest 3` | 设置女性胸部尺寸 0–5 |
+| `/scriptevent minepreggo:chest 1.0` | 女性胸部 scale 0.8–1.3 |
+| `/scriptevent minepreggo:clothing naked` | 预定义皮肤切裸体贴图 |
 | `/scriptevent minepreggo:stage 5` | 把妊娠推进到 P5 |
 | `/scriptevent minepreggo:birth` | 强制分娩 |
 | `/scriptevent minepreggo:grow` | 强制所有幼体成年 |
 | `/scriptevent minepreggo:clear` | 清除妊娠 |
 | `/scriptevent minepreggo:status` | 查看性别/关系/妊娠 |
+| `/scriptevent minepreggo:zombie_stage 5` | 最近僵尸娘切到 P5（并设为怀孕态） |
+| `/scriptevent minepreggo:zombie_naked true` | 最近僵尸娘使用裸体贴图 |
+| `/scriptevent minepreggo:zombie_form ill` | 最近僵尸娘切到 ill 贴图 |
+| `/scriptevent minepreggo:zombie_expression 6` | 最近僵尸娘切表情覆盖层（0–19） |
+| `/scriptevent minepreggo:zombie_reset` | 僵尸娘恢复基础未怀孕形态 |
 
 ## 7. 首版已知限制
 
@@ -151,7 +167,7 @@ dist/MinePreggo_26.1108.13_1.26.30-1.26.60.mcaddon   # 1.26.30–1.26.60
 | 妊娠不推进 | `/scriptevent minepreggo:status`；确认性别为女性 |
 | 分娩没生成 | 周围是否有空间；看内容日志是否有 `spawnEntity` 错误 |
 | 两个玩家模型重叠 | 性别动画没生效；看 `appearance.js` / `playAnimation` 日志 |
-| 胸部/孕肚不显示 | 确认女性且已怀孕；`/scriptevent minepreggo:chest 3`；看 `female_body` / `belly_pN` 的 geometry 与动画日志 |
+| 胸部/孕肚不显示 | 确认女性且已怀孕；`/scriptevent minepreggo:chest 1.0`；看 `female_body` / `belly_pN` 的 geometry 与动画日志 |
 | 预设皮肤不显示 Alex/Steve | 确认 minepreggo:skin 为 1；检查 steve / lex / lex_extra / lex_pN_extra 贴图路径是否被覆盖 |
 | `minecraft:icon -> texture ... not present in the Schema` | 物品 JSON 的 icon 用字符串形式或 `textures.default`，不要用旧的 `texture` 字段 |
 | `child 'animation_controllers' not valid here` | 控制器要写进 client entity 的 `animations` 映射，由 `scripts.animate` 引用；`description` 下没有 `animation_controllers` |

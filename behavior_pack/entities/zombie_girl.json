@@ -11,6 +11,43 @@
           "type": "bool",
           "default": false,
           "client_sync": true
+        },
+        "minepreggo:zombie_pregnant": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "minepreggo:zombie_stage": {
+          "type": "int",
+          "range": [
+            0,
+            9
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "minepreggo:zombie_naked": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "minepreggo:zombie_form": {
+          "type": "int",
+          "range": [
+            0,
+            1
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "minepreggo:zombie_expression": {
+          "type": "int",
+          "range": [
+            0,
+            19
+          ],
+          "default": 0,
+          "client_sync": true
         }
       }
     },

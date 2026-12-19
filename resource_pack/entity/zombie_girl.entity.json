@@ -7,17 +7,81 @@
         "default": "entity_alphatest"
       },
       "textures": {
-        "default": "textures/entity/minepreggo_custom/zombie_girl"
+        "expr_closed_eyes": "textures/entity/minepreggo_custom/expressions/zombie_girl_closed_eyes",
+        "expr_face_angry1": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_angry1",
+        "expr_face_angry2": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_angry2",
+        "expr_face_horny1": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_horny1",
+        "expr_face_horny2": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_horny2",
+        "expr_face_hostil": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_hostil",
+        "expr_face_hostil_pain": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_hostil_pain",
+        "expr_face_hostil_surprised": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_hostil_surprised",
+        "expr_face_pain1": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_pain1",
+        "expr_face_pain2": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_pain2",
+        "expr_face_pain3": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_pain3",
+        "expr_face_pain4": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_pain4",
+        "expr_face_post_miscarriage": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_post_miscarriage",
+        "expr_face_post_partum": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_post_partum",
+        "expr_face_sad1": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_sad1",
+        "expr_face_sad2": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_sad2",
+        "expr_face_sad3": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_sad3",
+        "expr_face_surprised1": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_surprised1",
+        "expr_face_surprised2": "textures/entity/minepreggo_custom/expressions/zombie_girl_face_surprised2",
+        "ill": "textures/entity/minepreggo_custom/ill_zombie_girl",
+        "default": "textures/entity/minepreggo_custom/zombie_girl",
+        "naked": "textures/entity/minepreggo_custom/zombie_girl_naked",
+        "p0": "textures/entity/minepreggo_custom/zombie_girl_p0",
+        "p0_naked": "textures/entity/minepreggo_custom/zombie_girl_p0_naked",
+        "p1": "textures/entity/minepreggo_custom/zombie_girl_p1",
+        "p1_naked": "textures/entity/minepreggo_custom/zombie_girl_p1_naked",
+        "p2": "textures/entity/minepreggo_custom/zombie_girl_p2",
+        "p2_naked": "textures/entity/minepreggo_custom/zombie_girl_p2_naked",
+        "p3": "textures/entity/minepreggo_custom/zombie_girl_p3",
+        "p3_naked": "textures/entity/minepreggo_custom/zombie_girl_p3_naked",
+        "p4": "textures/entity/minepreggo_custom/zombie_girl_p4",
+        "p4_naked": "textures/entity/minepreggo_custom/zombie_girl_p4_naked",
+        "p5": "textures/entity/minepreggo_custom/zombie_girl_p5",
+        "p5_naked": "textures/entity/minepreggo_custom/zombie_girl_p5_naked",
+        "p6": "textures/entity/minepreggo_custom/zombie_girl_p6",
+        "p6_naked": "textures/entity/minepreggo_custom/zombie_girl_p6_naked",
+        "p7": "textures/entity/minepreggo_custom/zombie_girl_p7",
+        "p7_naked": "textures/entity/minepreggo_custom/zombie_girl_p7_naked",
+        "p8": "textures/entity/minepreggo_custom/zombie_girl_p8",
+        "p8_naked": "textures/entity/minepreggo_custom/zombie_girl_p8_naked",
+        "p9": "textures/entity/minepreggo_custom/zombie_girl_p9",
+        "p9_naked": "textures/entity/minepreggo_custom/zombie_girl_p9_naked",
+        "expr_none": "textures/entity/minepreggo_custom/empty"
       },
       "geometry": {
-        "default": "geometry.minepreggo.zombie_girl"
+        "default": "geometry.minepreggo.zombie_girl",
+        "expression": "geometry.minepreggo.zombie_girl_expression",
+        "p0": "geometry.minepreggo.zombie_girl_p0",
+        "p1": "geometry.minepreggo.zombie_girl_p1",
+        "p2": "geometry.minepreggo.zombie_girl_p2",
+        "p3": "geometry.minepreggo.zombie_girl_p3",
+        "p4": "geometry.minepreggo.zombie_girl_p4",
+        "p5": "geometry.minepreggo.zombie_girl_p5",
+        "p6": "geometry.minepreggo.zombie_girl_p6",
+        "p7": "geometry.minepreggo.zombie_girl_p7",
+        "p8": "geometry.minepreggo.zombie_girl_p8",
+        "p9": "geometry.minepreggo.zombie_girl_p9"
       },
       "animations": {
         "idle": "animation.minepreggo.zombie_girl.idle",
         "walk": "animation.minepreggo.zombie_girl.walk",
         "sex_p1": "animation.minepreggo.zombie_girl.sex_p1",
         "sex_peak": "animation.minepreggo.zombie_girl.sex_peak",
-        "idle_walk": "controller.animation.minepreggo.zombie_girl.general"
+        "idle_walk": "controller.animation.minepreggo.zombie_girl.general",
+        "body_p0": "animation.minepreggo.zombie_girl.body_p0",
+        "body_p1": "animation.minepreggo.zombie_girl.body_p1",
+        "body_p2": "animation.minepreggo.zombie_girl.body_p2",
+        "body_p3": "animation.minepreggo.zombie_girl.body_p3",
+        "body_p4": "animation.minepreggo.zombie_girl.body_p4",
+        "body_p5": "animation.minepreggo.zombie_girl.body_p5",
+        "body_p6": "animation.minepreggo.zombie_girl.body_p6",
+        "body_p7": "animation.minepreggo.zombie_girl.body_p7",
+        "body_p8": "animation.minepreggo.zombie_girl.body_p8",
+        "body_p9": "animation.minepreggo.zombie_girl.body_p9",
+        "body_base": "animation.minepreggo.zombie_girl.body_base"
       },
       "scripts": {
         "animate": [
@@ -25,7 +89,18 @@
         ]
       },
       "render_controllers": [
-        "controller.render.minepreggo.zombie_girl"
+        "controller.render.minepreggo.zombie_girl.base",
+        "controller.render.minepreggo.zombie_girl.p0",
+        "controller.render.minepreggo.zombie_girl.p1",
+        "controller.render.minepreggo.zombie_girl.p2",
+        "controller.render.minepreggo.zombie_girl.p3",
+        "controller.render.minepreggo.zombie_girl.p4",
+        "controller.render.minepreggo.zombie_girl.p5",
+        "controller.render.minepreggo.zombie_girl.p6",
+        "controller.render.minepreggo.zombie_girl.p7",
+        "controller.render.minepreggo.zombie_girl.p8",
+        "controller.render.minepreggo.zombie_girl.p9",
+        "controller.render.minepreggo.zombie_girl.expression"
       ]
     }
   }

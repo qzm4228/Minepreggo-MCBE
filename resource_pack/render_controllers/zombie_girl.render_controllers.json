@@ -1,7 +1,255 @@
 {
   "format_version": "1.10.0",
   "render_controllers": {
-    "controller.render.minepreggo.zombie_girl": {
+    "controller.render.minepreggo.zombie_girl.base": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.base": [
+            "Texture.default",
+            "Texture.naked",
+            "Texture.ill",
+            "Texture.ill"
+          ]
+        }
+      },
+      "textures": [
+        "Array.base[q.property('minepreggo:zombie_form') * 2 + q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p0": {
+      "geometry": "Geometry.p0",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p0": [
+            "Texture.p0",
+            "Texture.p0_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p0[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p1": {
+      "geometry": "Geometry.p1",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p1": [
+            "Texture.p1",
+            "Texture.p1_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p1[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p2": {
+      "geometry": "Geometry.p2",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p2": [
+            "Texture.p2",
+            "Texture.p2_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p2[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p3": {
+      "geometry": "Geometry.p3",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p3": [
+            "Texture.p3",
+            "Texture.p3_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p3[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p4": {
+      "geometry": "Geometry.p4",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p4": [
+            "Texture.p4",
+            "Texture.p4_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p4[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p5": {
+      "geometry": "Geometry.p5",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p5": [
+            "Texture.p5",
+            "Texture.p5_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p5[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p6": {
+      "geometry": "Geometry.p6",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p6": [
+            "Texture.p6",
+            "Texture.p6_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p6[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p7": {
+      "geometry": "Geometry.p7",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p7": [
+            "Texture.p7",
+            "Texture.p7_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p7[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p8": {
+      "geometry": "Geometry.p8",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p8": [
+            "Texture.p8",
+            "Texture.p8_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p8[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.p9": {
+      "geometry": "Geometry.p9",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.p9": [
+            "Texture.p9",
+            "Texture.p9_naked"
+          ]
+        }
+      },
+      "textures": [
+        "Array.p9[q.property('minepreggo:zombie_naked')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.expression": {
+      "geometry": "Geometry.expression",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "arrays": {
+        "textures": {
+          "Array.expr": [
+            "Texture.expr_none",
+            "Texture.expr_closed_eyes",
+            "Texture.expr_face_angry1",
+            "Texture.expr_face_angry2",
+            "Texture.expr_face_horny1",
+            "Texture.expr_face_horny2",
+            "Texture.expr_face_hostil",
+            "Texture.expr_face_hostil_pain",
+            "Texture.expr_face_hostil_surprised",
+            "Texture.expr_face_pain1",
+            "Texture.expr_face_pain2",
+            "Texture.expr_face_pain3",
+            "Texture.expr_face_pain4",
+            "Texture.expr_face_post_miscarriage",
+            "Texture.expr_face_post_partum",
+            "Texture.expr_face_sad1",
+            "Texture.expr_face_sad2",
+            "Texture.expr_face_sad3",
+            "Texture.expr_face_surprised1",
+            "Texture.expr_face_surprised2"
+          ]
+        }
+      },
+      "textures": [
+        "Array.expr[q.property('minepreggo:zombie_expression')]"
+      ]
+    },
+    "controller.render.minepreggo.zombie_girl.baby": {
       "geometry": "Geometry.default",
       "materials": [
         {

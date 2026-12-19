@@ -16,7 +16,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_base_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -276,7 +276,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_base_root",
           "pivot": [
             0.0,
             0.0,
@@ -309,7 +309,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p0_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -695,7 +695,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p0_root",
           "pivot": [
             0.0,
             0.0,
@@ -728,7 +728,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p1_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -1115,7 +1115,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p1_root",
           "pivot": [
             0.0,
             0.0,
@@ -1148,7 +1148,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p2_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -1535,7 +1535,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p2_root",
           "pivot": [
             0.0,
             0.0,
@@ -1568,7 +1568,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p3_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -2117,7 +2117,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p3_root",
           "pivot": [
             0.0,
             0.0,
@@ -2150,7 +2150,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p4_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -2716,7 +2716,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p4_root",
           "pivot": [
             0.0,
             0.0,
@@ -2749,7 +2749,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p5_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -3316,7 +3316,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p5_root",
           "pivot": [
             0.0,
             0.0,
@@ -3349,7 +3349,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p6_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -4098,7 +4098,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p6_root",
           "pivot": [
             0.0,
             0.0,
@@ -4131,7 +4131,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p7_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -5209,7 +5209,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p7_root",
           "pivot": [
             0.0,
             0.0,
@@ -5242,7 +5242,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p8_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -6254,7 +6254,7 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p8_root",
           "pivot": [
             0.0,
             0.0,
@@ -6287,7 +6287,7 @@
       },
       "bones": [
         {
-          "name": "root",
+          "name": "zg_p9_root",
           "parent": null,
           "pivot": [
             0.0,
@@ -7309,7 +7309,106 @@
         },
         {
           "name": "player",
-          "parent": "root",
+          "parent": "zg_p9_root",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "waist",
+          "parent": "player",
+          "pivot": [
+            0.0,
+            12.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "description": {
+        "identifier": "geometry.minepreggo.zombie_girl_expression",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "zg_expr_root",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "waist",
+          "pivot": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                24.0,
+                -4.0
+              ],
+              "size": [
+                8.0,
+                8.0,
+                8.0
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "inflate": 0.01
+            }
+          ]
+        },
+        {
+          "name": "hat",
+          "parent": "head",
+          "pivot": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                24.0,
+                -4.0
+              ],
+              "size": [
+                8.0,
+                8.0,
+                8.0
+              ],
+              "uv": [
+                32,
+                0
+              ],
+              "inflate": 0.26
+            }
+          ]
+        },
+        {
+          "name": "player",
+          "parent": "zg_expr_root",
           "pivot": [
             0.0,
             0.0,

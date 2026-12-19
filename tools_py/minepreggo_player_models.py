@@ -22,6 +22,7 @@ OUT_GEO = Path(r"H:\Projects\Addons\minepreggo\resource_pack\models\entity\minep
 OUT_ANIM = Path(r"H:\Projects\Addons\minepreggo\resource_pack\animations\minepreggo_player.animations.json")
 
 SKINS = ("own", "steve", "alex")
+MODE_NAMES = ("default", "predefined", "predefined_naked")
 
 # Java humanoid Y points down from the shoulder line at y=24; Bedrock Y points
 # up from the feet. build_geometry mirrors the axis and converts radians to
@@ -400,6 +401,12 @@ def main() -> int:
             "stage": "bR.java",
             "texture": (64, 128),
         },
+        "predefined_naked": {
+            "body": "b",
+            "boobs": ("aF", "bQ.java"),
+            "stage": "bR.java",
+            "texture": (64, 128),
+        },
     }
     methods = ["aQ", "aR", "aS", "aT", "aU", "aV", "aW", "aX", "aY", "aZ"]
     geometries = []
@@ -440,17 +447,17 @@ def main() -> int:
     base_roots = [
         f"{gender}_{mode}_root"
         for gender in ("male", "female")
-        for mode in ("default", "predefined")
+        for mode in MODE_NAMES
     ]
-    body_roots = [f"female_body_{mode}_root" for mode in ("default", "predefined")]
+    body_roots = [f"female_body_{mode}_root" for mode in MODE_NAMES]
     stage_roots = [
         f"belly_p{stage}_{mode}_root"
-        for mode in ("default", "predefined")
+        for mode in MODE_NAMES
         for stage in range(10)
     ]
 
     animations: dict[str, dict] = {}
-    for mode in ("default", "predefined"):
+    for mode in MODE_NAMES:
         for gender in ("male", "female"):
             bones = {root: {"scale": [0, 0, 0]} for root in base_roots}
             bones.update({root: {"scale": [0, 0, 0]} for root in body_roots})
@@ -469,7 +476,7 @@ def main() -> int:
         "animation_length": 0.05,
         "bones": {root: {"scale": [0, 0, 0]} for root in stage_roots},
     }
-    for mode in ("default", "predefined"):
+    for mode in MODE_NAMES:
         for stage in range(10):
             bones = {root: {"scale": [0, 0, 0]} for root in body_roots}
             bones.update({root: {"scale": [0, 0, 0]} for root in stage_roots})
@@ -480,14 +487,14 @@ def main() -> int:
                 "bones": bones,
             }
 
-    chest_scales = {0: 0.0, 1: 0.8, 2: 1.0, 3: 1.15, 4: 1.3, 5: 1.45}
-    for size, scale in chest_scales.items():
-        name = (
-            "animation.minepreggo.player.chest.off"
-            if size == 0
-            else f"animation.minepreggo.player.chest.size{size}"
-        )
-        animations[name] = {
+    animations["animation.minepreggo.player.chest.off"] = {
+        "loop": True,
+        "animation_length": 0.05,
+        "bones": {"boobs": {"scale": [0, 0, 0]}},
+    }
+    for index in range(11):
+        scale = round(0.8 + 0.05 * index, 2)
+        animations[f"animation.minepreggo.player.chest.c{index}"] = {
             "loop": True,
             "animation_length": 0.05,
             "bones": {"boobs": {"scale": [scale, scale, scale]}},
@@ -499,7 +506,7 @@ def main() -> int:
                    indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    print("[minepreggo_player_models] default + predefined body/stages + animations")
+    print("[minepreggo_player_models] default + predefined(dressed/naked) body/stages + animations")
     return 0
 
 

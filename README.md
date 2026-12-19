@@ -8,7 +8,9 @@
 - 工程结构、生产线与移植阶段：见 [`docs/minepreggo-port.md`](docs/minepreggo-port.md)
 - 内容计划（Minepreggo 性别/妊娠内核 + NoN 可交互性交系统）：见 [`docs/content-plan.md`](docs/content-plan.md)
 - 第一条可玩线的实机测试步骤：见 [`docs/test-guide.md`](docs/test-guide.md)
-- 玩家外观（male/female 双模型 + Minepreggo `bP.b`/`bQ`/`bR` 身体/胸部/腹部层）：见 [`docs/player-appearance.md`](docs/player-appearance.md)
+- 玩家外观：严格按 `lg_0` 的 `DEFAULT` / `PREDEFINED`，女性 `bP.a/bN/bO` 或 `bP.b/bQ/bR`；见 [`docs/player-appearance.md`](docs/player-appearance.md)
+- 僵尸少女模型/纹理：基础 + P0–P9 + 裸体 + ill + 19 表情；见 [`docs/zombie-girl.md`](docs/zombie-girl.md)
+- 原始模组深度笔记：状态机、生育力、妊娠阶段、实体族、NoN 边界；见 [`docs/original-minepreggo-deep-dive.md`](docs/original-minepreggo-deep-dive.md)
 
 ## 一条命令
 
@@ -46,7 +48,8 @@ dist/MinePreggo_<版本>_<目标>_Mobile.mcaddon   # Mobile
 - [x] **第一条可玩线**：性别 → 僵尸娘互动 → 受孕 → P0–P9 → direct 产子 → 子代成长
 - [x] 从 NoNpack 导入 player 骨架、基础 skin、`playermplayer` 动画
 - [x] 交互道具、僵尸娘生成蛋、调试命令、测试指南
-- [x] 玩家外观严格按 Minepreggo `DEFAULT` / `PREDEFINED`：默认玩家皮肤；预设女性 Alex、男性 Steve；`female_body` / `belly_p0..p9` 分层已接入。
+- [x] 玩家外观严格按 Minepreggo `DEFAULT` / `PREDEFINED`：玩家皮肤、女性 Alex、男性 Steve；补齐预定义 naked、`bP.a/bN/bO` / `bP.b/bQ/bR` 三层、0.8–1.3 胸部 scale 和 6/3/30 套动画层。
+- [x] 僵尸少女完整模型/纹理：基础 + P0–P9 + 裸体 + ill + 19 表情；43 张 128×128 贴图、12 个成人 + 1 个 baby 渲染控制器、服务端 playAnimation 控制阶段。
 - [ ] 护甲与第一人称适配（玩家皮肤已直接使用，附加层可能穿模）
 - [ ] 方块 / 物品 / 配方 / 掉落表（全量）
 - [ ] 其余物种与逐阶段胸部/臀部外观

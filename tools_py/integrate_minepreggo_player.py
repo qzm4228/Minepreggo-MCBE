@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(r"H:\Projects\Addons\minepreggo")
 RES = ROOT / "resource_pack"
 THIRD = "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
-MODES = ("default", "predefined")
+MODES = ("default", "predefined", "predefined_naked")
 ALEX = "textures/entity/minepreggo/player/predefined/alex"
 STEVE = "textures/entity/minepreggo/player/predefined/steve"
 
@@ -32,12 +32,14 @@ def rename_root(geo: dict, target: str) -> dict:
             "male_root", "male_own_root", "female_root", "female_own_root",
             "male_default_root", "female_default_root",
             "male_predefined_root", "female_predefined_root",
+            "male_predefined_naked_root", "female_predefined_naked_root",
         }:
             bone["name"] = target
         if bone.get("parent") in {
             "male_root", "male_own_root", "female_root", "female_own_root",
             "male_default_root", "female_default_root",
             "male_predefined_root", "female_predefined_root",
+            "male_predefined_naked_root", "female_predefined_naked_root",
         }:
             bone["parent"] = target
     return geo
@@ -59,21 +61,17 @@ def build_base_geometry() -> None:
     )
 
     variants = []
-    for mode, gender, source in (
-        ("default", "male", male),
-        ("default", "female", female),
-        ("predefined", "male", male),
-        ("predefined", "female", female),
-    ):
-        geo = copy.deepcopy(source)
-        identifier = f"geometry.minepreggo.{gender}_{mode}"
-        geo["description"]["identifier"] = identifier
-        rename_root(geo, f"{gender}_{mode}_root")
-        for bone in geo.get("bones", []):
-            locators = bone.get("locators")
-            if locators and "lead_hold" in locators:
-                locators["lead_hold"] = [-6, 15, 1]
-        variants.append(geo)
+    for mode in MODES:
+        for gender, source in (("male", male), ("female", female)):
+            geo = copy.deepcopy(source)
+            identifier = f"geometry.minepreggo.{gender}_{mode}"
+            geo["description"]["identifier"] = identifier
+            rename_root(geo, f"{gender}_{mode}_root")
+            for bone in geo.get("bones", []):
+                locators = bone.get("locators")
+                if locators and "lead_hold" in locators:
+                    locators["lead_hold"] = [-6, 15, 1]
+            variants.append(geo)
     data["minecraft:geometry"] = variants
     save(path, data)
 
@@ -85,8 +83,11 @@ def write_render_controllers() -> None:
         ("female_default", "Geometry.female_default", "Texture.default"),
         ("male_predefined", "Geometry.male_predefined", "Texture.steve"),
         ("female_predefined", "Geometry.female_predefined", "Texture.alex"),
+        ("male_predefined_naked", "Geometry.male_predefined_naked", "Texture.steve_naked"),
+        ("female_predefined_naked", "Geometry.female_predefined_naked", "Texture.alex_naked"),
         ("female_body_default", "Geometry.female_body_default", "Texture.default"),
         ("female_body_predefined", "Geometry.female_body_predefined", "Texture.alex_extra"),
+        ("female_body_predefined_naked", "Geometry.female_body_predefined_naked", "Texture.alex_extra_naked"),
     ):
         controllers[f"controller.render.minepreggo.player.{name}"] = {
             "geometry": geometry,
@@ -96,7 +97,12 @@ def write_render_controllers() -> None:
         }
     for mode in MODES:
         for stage in range(10):
-            texture = "Texture.default" if mode == "default" else f"Texture.alex_p{stage}_extra"
+            if mode == "default":
+                texture = "Texture.default"
+            elif mode == "predefined":
+                texture = f"Texture.alex_p{stage}_extra"
+            else:
+                texture = f"Texture.alex_p{stage}_extra_naked"
             controllers[f"controller.render.minepreggo.belly_p{stage}_{mode}"] = {
                 "geometry": f"Geometry.belly_p{stage}_{mode}",
                 "materials": [{"*": "Material.default"}],
@@ -121,10 +127,14 @@ def update_entity() -> None:
     textures["default"] = "textures/entity/steve"
     textures["cape"] = "textures/entity/cape_invisible"
     textures["steve"] = f"{STEVE}/steve"
+    textures["steve_naked"] = f"{STEVE}/steve_naked"
     textures["alex"] = f"{ALEX}/alex"
+    textures["alex_naked"] = f"{ALEX}/alex_naked"
     textures["alex_extra"] = f"{ALEX}/alex_extra"
+    textures["alex_extra_naked"] = f"{ALEX}/alex_extra_naked"
     for stage in range(10):
         textures[f"alex_p{stage}_extra"] = f"{ALEX}/alex_p{stage}_extra"
+        textures[f"alex_p{stage}_extra_naked"] = f"{ALEX}/alex_p{stage}_extra_naked"
 
     geometry = desc["geometry"]
     for key in list(geometry):
@@ -146,6 +156,7 @@ def update_entity() -> None:
         if (
             key.startswith("animation.minepreggo.player.")
             or key.startswith("chest.")
+            or key.startswith("chest_")
             or key.startswith("belly.")
             or key.startswith("belly_p")
             or key.startswith("gender_")
@@ -156,7 +167,7 @@ def update_entity() -> None:
     names = []
     for mode in MODES:
         names += [f"gender_male_{mode}", f"gender_female_{mode}"]
-    names += ["chest.off", *(f"chest.size{i}" for i in range(1, 6)), "belly.off"]
+    names += ["chest.off", *(f"chest.c{i}" for i in range(11)), "belly.off"]
     for mode in MODES:
         names += [f"belly.p{stage}_{mode}" for stage in range(10)]
     for name in names:
@@ -173,8 +184,11 @@ def update_entity() -> None:
         "controller.render.minepreggo.player.female_default",
         "controller.render.minepreggo.player.male_predefined",
         "controller.render.minepreggo.player.female_predefined",
+        "controller.render.minepreggo.player.male_predefined_naked",
+        "controller.render.minepreggo.player.female_predefined_naked",
         "controller.render.minepreggo.player.female_body_default",
         "controller.render.minepreggo.player.female_body_predefined",
+        "controller.render.minepreggo.player.female_body_predefined_naked",
     ):
         controllers.append({controller: THIRD})
     for mode in MODES:

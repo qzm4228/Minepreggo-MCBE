@@ -65,6 +65,38 @@
         }
       ]
     },
+    "controller.render.minepreggo.player.male_predefined_naked": {
+      "geometry": "Geometry.male_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.steve_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.player.female_predefined_naked": {
+      "geometry": "Geometry.female_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
     "controller.render.minepreggo.player.female_body_default": {
       "geometry": "Geometry.female_body_default",
       "materials": [
@@ -90,6 +122,22 @@
       ],
       "textures": [
         "Texture.alex_extra"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.player.female_body_predefined_naked": {
+      "geometry": "Geometry.female_body_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_extra_naked"
       ],
       "part_visibility": [
         {
@@ -410,6 +458,166 @@
       ],
       "textures": [
         "Texture.alex_p9_extra"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p0_predefined_naked": {
+      "geometry": "Geometry.belly_p0_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p0_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p1_predefined_naked": {
+      "geometry": "Geometry.belly_p1_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p1_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p2_predefined_naked": {
+      "geometry": "Geometry.belly_p2_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p2_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p3_predefined_naked": {
+      "geometry": "Geometry.belly_p3_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p3_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p4_predefined_naked": {
+      "geometry": "Geometry.belly_p4_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p4_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p5_predefined_naked": {
+      "geometry": "Geometry.belly_p5_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p5_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p6_predefined_naked": {
+      "geometry": "Geometry.belly_p6_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p6_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p7_predefined_naked": {
+      "geometry": "Geometry.belly_p7_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p7_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p8_predefined_naked": {
+      "geometry": "Geometry.belly_p8_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p8_extra_naked"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        }
+      ]
+    },
+    "controller.render.minepreggo.belly_p9_predefined_naked": {
+      "geometry": "Geometry.belly_p9_predefined_naked",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.alex_p9_extra_naked"
       ],
       "part_visibility": [
         {

@@ -24,7 +24,20 @@
         "alex_p6_extra": "textures/entity/minepreggo/player/predefined/alex/alex_p6_extra",
         "alex_p7_extra": "textures/entity/minepreggo/player/predefined/alex/alex_p7_extra",
         "alex_p8_extra": "textures/entity/minepreggo/player/predefined/alex/alex_p8_extra",
-        "alex_p9_extra": "textures/entity/minepreggo/player/predefined/alex/alex_p9_extra"
+        "alex_p9_extra": "textures/entity/minepreggo/player/predefined/alex/alex_p9_extra",
+        "steve_naked": "textures/entity/minepreggo/player/predefined/steve/steve_naked",
+        "alex_naked": "textures/entity/minepreggo/player/predefined/alex/alex_naked",
+        "alex_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_extra_naked",
+        "alex_p0_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p0_extra_naked",
+        "alex_p1_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p1_extra_naked",
+        "alex_p2_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p2_extra_naked",
+        "alex_p3_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p3_extra_naked",
+        "alex_p4_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p4_extra_naked",
+        "alex_p5_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p5_extra_naked",
+        "alex_p6_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p6_extra_naked",
+        "alex_p7_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p7_extra_naked",
+        "alex_p8_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p8_extra_naked",
+        "alex_p9_extra_naked": "textures/entity/minepreggo/player/predefined/alex/alex_p9_extra_naked"
       },
       "geometry": {
         "default": "geometry.humanoid.custom",
@@ -54,7 +67,20 @@
         "belly_p6_predefined": "geometry.minepreggo.belly_p6_predefined",
         "belly_p7_predefined": "geometry.minepreggo.belly_p7_predefined",
         "belly_p8_predefined": "geometry.minepreggo.belly_p8_predefined",
-        "belly_p9_predefined": "geometry.minepreggo.belly_p9_predefined"
+        "belly_p9_predefined": "geometry.minepreggo.belly_p9_predefined",
+        "male_predefined_naked": "geometry.minepreggo.male_predefined_naked",
+        "female_predefined_naked": "geometry.minepreggo.female_predefined_naked",
+        "female_body_predefined_naked": "geometry.minepreggo.female_body_predefined_naked",
+        "belly_p0_predefined_naked": "geometry.minepreggo.belly_p0_predefined_naked",
+        "belly_p1_predefined_naked": "geometry.minepreggo.belly_p1_predefined_naked",
+        "belly_p2_predefined_naked": "geometry.minepreggo.belly_p2_predefined_naked",
+        "belly_p3_predefined_naked": "geometry.minepreggo.belly_p3_predefined_naked",
+        "belly_p4_predefined_naked": "geometry.minepreggo.belly_p4_predefined_naked",
+        "belly_p5_predefined_naked": "geometry.minepreggo.belly_p5_predefined_naked",
+        "belly_p6_predefined_naked": "geometry.minepreggo.belly_p6_predefined_naked",
+        "belly_p7_predefined_naked": "geometry.minepreggo.belly_p7_predefined_naked",
+        "belly_p8_predefined_naked": "geometry.minepreggo.belly_p8_predefined_naked",
+        "belly_p9_predefined_naked": "geometry.minepreggo.belly_p9_predefined_naked"
       },
       "scripts": {
         "scale": "0.9375",
@@ -144,12 +170,6 @@
         "crawling.legs": "animation.player.crawl.legs",
         "holding_heavy_core": "animation.player.holding_heavy_core",
         "riding.root": "animation.player.riding.root",
-        "chest_size1": "animation.minepreggo.player.chest.size1",
-        "chest_size2": "animation.minepreggo.player.chest.size2",
-        "chest_size3": "animation.minepreggo.player.chest.size3",
-        "chest_size4": "animation.minepreggo.player.chest.size4",
-        "chest_size5": "animation.minepreggo.player.chest.size5",
-        "chest_off": "animation.minepreggo.player.chest.off",
         "belly_off": "animation.minepreggo.player.belly.off",
         "animation.minepreggo.player.gender_male_default": "animation.minepreggo.player.gender_male_default",
         "gender_male_default": "animation.minepreggo.player.gender_male_default",
@@ -159,12 +179,34 @@
         "gender_male_predefined": "animation.minepreggo.player.gender_male_predefined",
         "animation.minepreggo.player.gender_female_predefined": "animation.minepreggo.player.gender_female_predefined",
         "gender_female_predefined": "animation.minepreggo.player.gender_female_predefined",
+        "animation.minepreggo.player.gender_male_predefined_naked": "animation.minepreggo.player.gender_male_predefined_naked",
+        "gender_male_predefined_naked": "animation.minepreggo.player.gender_male_predefined_naked",
+        "animation.minepreggo.player.gender_female_predefined_naked": "animation.minepreggo.player.gender_female_predefined_naked",
+        "gender_female_predefined_naked": "animation.minepreggo.player.gender_female_predefined_naked",
         "animation.minepreggo.player.chest.off": "animation.minepreggo.player.chest.off",
-        "animation.minepreggo.player.chest.size1": "animation.minepreggo.player.chest.size1",
-        "animation.minepreggo.player.chest.size2": "animation.minepreggo.player.chest.size2",
-        "animation.minepreggo.player.chest.size3": "animation.minepreggo.player.chest.size3",
-        "animation.minepreggo.player.chest.size4": "animation.minepreggo.player.chest.size4",
-        "animation.minepreggo.player.chest.size5": "animation.minepreggo.player.chest.size5",
+        "chest_off": "animation.minepreggo.player.chest.off",
+        "animation.minepreggo.player.chest.c0": "animation.minepreggo.player.chest.c0",
+        "chest_c0": "animation.minepreggo.player.chest.c0",
+        "animation.minepreggo.player.chest.c1": "animation.minepreggo.player.chest.c1",
+        "chest_c1": "animation.minepreggo.player.chest.c1",
+        "animation.minepreggo.player.chest.c2": "animation.minepreggo.player.chest.c2",
+        "chest_c2": "animation.minepreggo.player.chest.c2",
+        "animation.minepreggo.player.chest.c3": "animation.minepreggo.player.chest.c3",
+        "chest_c3": "animation.minepreggo.player.chest.c3",
+        "animation.minepreggo.player.chest.c4": "animation.minepreggo.player.chest.c4",
+        "chest_c4": "animation.minepreggo.player.chest.c4",
+        "animation.minepreggo.player.chest.c5": "animation.minepreggo.player.chest.c5",
+        "chest_c5": "animation.minepreggo.player.chest.c5",
+        "animation.minepreggo.player.chest.c6": "animation.minepreggo.player.chest.c6",
+        "chest_c6": "animation.minepreggo.player.chest.c6",
+        "animation.minepreggo.player.chest.c7": "animation.minepreggo.player.chest.c7",
+        "chest_c7": "animation.minepreggo.player.chest.c7",
+        "animation.minepreggo.player.chest.c8": "animation.minepreggo.player.chest.c8",
+        "chest_c8": "animation.minepreggo.player.chest.c8",
+        "animation.minepreggo.player.chest.c9": "animation.minepreggo.player.chest.c9",
+        "chest_c9": "animation.minepreggo.player.chest.c9",
+        "animation.minepreggo.player.chest.c10": "animation.minepreggo.player.chest.c10",
+        "chest_c10": "animation.minepreggo.player.chest.c10",
         "animation.minepreggo.player.belly.off": "animation.minepreggo.player.belly.off",
         "animation.minepreggo.player.belly.p0_default": "animation.minepreggo.player.belly.p0_default",
         "belly_p0_default": "animation.minepreggo.player.belly.p0_default",
@@ -205,7 +247,27 @@
         "animation.minepreggo.player.belly.p8_predefined": "animation.minepreggo.player.belly.p8_predefined",
         "belly_p8_predefined": "animation.minepreggo.player.belly.p8_predefined",
         "animation.minepreggo.player.belly.p9_predefined": "animation.minepreggo.player.belly.p9_predefined",
-        "belly_p9_predefined": "animation.minepreggo.player.belly.p9_predefined"
+        "belly_p9_predefined": "animation.minepreggo.player.belly.p9_predefined",
+        "animation.minepreggo.player.belly.p0_predefined_naked": "animation.minepreggo.player.belly.p0_predefined_naked",
+        "belly_p0_predefined_naked": "animation.minepreggo.player.belly.p0_predefined_naked",
+        "animation.minepreggo.player.belly.p1_predefined_naked": "animation.minepreggo.player.belly.p1_predefined_naked",
+        "belly_p1_predefined_naked": "animation.minepreggo.player.belly.p1_predefined_naked",
+        "animation.minepreggo.player.belly.p2_predefined_naked": "animation.minepreggo.player.belly.p2_predefined_naked",
+        "belly_p2_predefined_naked": "animation.minepreggo.player.belly.p2_predefined_naked",
+        "animation.minepreggo.player.belly.p3_predefined_naked": "animation.minepreggo.player.belly.p3_predefined_naked",
+        "belly_p3_predefined_naked": "animation.minepreggo.player.belly.p3_predefined_naked",
+        "animation.minepreggo.player.belly.p4_predefined_naked": "animation.minepreggo.player.belly.p4_predefined_naked",
+        "belly_p4_predefined_naked": "animation.minepreggo.player.belly.p4_predefined_naked",
+        "animation.minepreggo.player.belly.p5_predefined_naked": "animation.minepreggo.player.belly.p5_predefined_naked",
+        "belly_p5_predefined_naked": "animation.minepreggo.player.belly.p5_predefined_naked",
+        "animation.minepreggo.player.belly.p6_predefined_naked": "animation.minepreggo.player.belly.p6_predefined_naked",
+        "belly_p6_predefined_naked": "animation.minepreggo.player.belly.p6_predefined_naked",
+        "animation.minepreggo.player.belly.p7_predefined_naked": "animation.minepreggo.player.belly.p7_predefined_naked",
+        "belly_p7_predefined_naked": "animation.minepreggo.player.belly.p7_predefined_naked",
+        "animation.minepreggo.player.belly.p8_predefined_naked": "animation.minepreggo.player.belly.p8_predefined_naked",
+        "belly_p8_predefined_naked": "animation.minepreggo.player.belly.p8_predefined_naked",
+        "animation.minepreggo.player.belly.p9_predefined_naked": "animation.minepreggo.player.belly.p9_predefined_naked",
+        "belly_p9_predefined_naked": "animation.minepreggo.player.belly.p9_predefined_naked"
       },
       "render_controllers": [
         {
@@ -233,10 +295,19 @@
           "controller.render.minepreggo.player.female_predefined": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
         },
         {
+          "controller.render.minepreggo.player.male_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.player.female_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
           "controller.render.minepreggo.player.female_body_default": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
         },
         {
           "controller.render.minepreggo.player.female_body_predefined": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.player.female_body_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
         },
         {
           "controller.render.minepreggo.belly_p0_default": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
@@ -297,6 +368,36 @@
         },
         {
           "controller.render.minepreggo.belly_p9_predefined": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p0_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p1_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p2_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p3_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p4_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p5_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p6_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p7_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p8_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.minepreggo.belly_p9_predefined_naked": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
         }
       ],
       "enable_attachables": true

@@ -129,7 +129,8 @@ export function getDue(player) {
   return num(player, KEYS.due, 0);
 }
 
-export function showGenderForm(player, retries = 3) {
+export function showGenderForm(player) {
+  const startedAt = Date.now();
   return new ActionFormData()
     .title("Minepreggo")
     .body("选择你的角色性别。\n\n女性可以怀孕；男性不会怀孕。\n之后可用 /scriptevent minepreggo:gender 修改。")
@@ -138,15 +139,14 @@ export function showGenderForm(player, retries = 3) {
     .show(player)
     .then((result) => {
       if (result.canceled) {
-        // The player can still be on the loading screen when the first form is
-        // shown. Retry only for the "busy" reason; a deliberate close is final.
-        if (String(result.cancelationReason ?? "").includes("Busy") && retries > 0) {
-          system.runTimeout(() => {
-            try {
-              if (getGender(player) < 0) showGenderForm(player, retries - 1);
-            } catch {}
-          }, 40);
-        } else if (getGender(player) < 0) {
+        // A form opened while the client is still loading resolves immediately
+        // with "busy"/"closed". Real players cannot read and close the form in
+        // under a second, so treat that as "not shown yet": leave the gender
+        // unset and let the join checker try again.
+        const elapsed = Date.now() - startedAt;
+        const reason = String(result.cancelationReason ?? "");
+        if (reason.includes("Busy") || elapsed < 1000) return;
+        if (getGender(player) < 0) {
           // Original menu close behaviour: default to male + default skin.
           setGender(player, 0);
           set(player, KEYS.skin, 0);
@@ -160,18 +160,13 @@ export function showGenderForm(player, retries = 3) {
       system.runTimeout(() => showSkinForm(player), 20);
     })
     .catch(() => {
-      if (retries > 0) {
-        system.runTimeout(() => {
-          try {
-            if (getGender(player) < 0) showGenderForm(player, retries - 1);
-          } catch {}
-        }, 40);
-      }
+      // Client not ready; the join checker re-prompts on a later tick.
     });
 }
 
 export function showSkinForm(player) {
-  const current = Math.max(0, Math.min(1, Math.trunc(num(player, KEYS.skin, 0))));
+  // Own skin is the default. Legacy values other than 1 are shown as default.
+  const current = num(player, KEYS.skin, 0) === 1 ? 1 : 0;
   const label = (value, text) => `${current === value ? "§a✔ " : ""}${text}`;
   return new ActionFormData()
     .title("Minepreggo · 皮肤")

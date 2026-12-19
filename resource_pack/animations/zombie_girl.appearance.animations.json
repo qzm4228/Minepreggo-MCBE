@@ -1,0 +1,918 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.minepreggo.zombie_girl.body_base": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p0": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p1": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p2": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p3": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p4": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p5": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p6": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p7": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p8": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minepreggo.zombie_girl.body_p9": {
+      "loop": true,
+      "animation_length": 0.05,
+      "bones": {
+        "zg_base_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p0_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p1_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p2_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p3_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p4_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p5_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p6_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p7_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p8_root": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "zg_p9_root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}
